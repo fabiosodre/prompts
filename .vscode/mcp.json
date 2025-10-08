@@ -1,0 +1,15 @@
+{
+  "servers": {
+    "Figma MCP": {
+      "command": "cmd",
+      "args": [
+        "/c",
+        "npx",
+        "-y",
+        "figma-developer-mcp",
+        "--figma-api-key=figd_k9xdbnraa9_mcYorxLxh0_poqQDwkkE36NpN3A5b",
+        "--stdio"
+      ]
+    }
+  }
+}
